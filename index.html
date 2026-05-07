@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie App</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/bootstrap.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="search-container">
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Enter movie name..."
+          id="searchWord"
+        />
+        <button class="search-btn">
+          <i
+            class="fa-solid fa-magnifying-glass fa-beat fa-lg"
+            style="color: rgba(116, 192, 252, 1)"
+          ></i>
+        </button>
+      </div>
+
+      <div class="moviess" id="container">
+        <div class="row g-3" id="gridBody"></div>
+      </div>
+    </div>
+    <script src="./js/index.js"></script>
+    <script src="./js/bootstrap.bundle.js"></script>
+  </body>
+</html>
